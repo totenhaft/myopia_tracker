@@ -237,6 +237,7 @@
         Object.assign(DICT, {"진행 중": ["Ongoing", "进行中", "継続中"], "⏹ 중단": ["⏹ Stop", "⏹ 停止", "⏹ 中止"], "치료 중단": ["Stop Treatment", "停止治疗", "治療中止"], "중단 취소": ["Undo stop", "取消停止", "中止を取り消す"], "중단일": ["Stop Date", "停止日期", "中止日"], "중단": ["Stopped", "停止", "中止"], "치료 중": ["On Treatment", "治疗中", "治療中"], "중단 후": ["After Stop", "停止后", "中止後"], "치료 중 속도": ["On-Treatment Rate", "治疗中速度", "治療中の速度"], "중단 후 속도": ["Post-Stop Rate", "停止后速度", "中止後の速度"], "리바운드": ["Rebound", "反弹", "リバウンド"], "리바운드 의심": ["Possible rebound", "疑似反弹", "リバウンドの疑い"], "약간 증가": ["Slight increase", "略有增加", "やや増加"], "리바운드 없음": ["No rebound", "无反弹", "リバウンドなし"], "빠른 진행": ["Rapid progression", "进展较快", "急速な進行"], "중단일을 입력하세요.": ["Please enter a stop date.", "请输入停止日期。", "中止日を入力してください。"], "중단일을 기록하면 차트에 사용 기간이 표시되고, 중단 후 리바운드(성장 속도 재증가) 여부를 분석합니다.": ["Recording a stop date shows the treatment period on the chart and analyzes whether rebound (renewed faster growth) occurs after stopping.", "记录停止日期后，图表会显示使用期间，并分析停止后是否出现反弹（增长速度再次加快）。", "中止日を記録すると、チャートに使用期間が表示され、中止後のリバウンド（成長速度の再増加）の有無を分析します。"], "* 중단 후 속도: 중단일 측정치부터 다음 치료 시작 전까지. 치료 중보다 0.1mm/년 이상 빠르고 0.2mm/년 이상이면 '리바운드 의심'으로 표시합니다.": ["* Post-stop rate: from the measurement on the stop date until the next treatment starts. Marked 'Possible rebound' if it is at least 0.1 mm/yr faster than during treatment and at least 0.2 mm/yr.", "* 停止后速度：从停止当日的测量值到下一次治疗开始前。若比治疗期间快0.1mm/年以上且达到0.2mm/年以上，则标记为“疑似反弹”。", "* 中止後の速度：中止日の測定値から次の治療開始前まで。治療中より0.1mm/年以上速く、かつ0.2mm/年以上の場合「リバウンドの疑い」と表示します。"]});  // 치료 중단 기능 문구
         Object.assign(DICT, {"기대치 대비 억제량": ["Reduction vs. Expected", "较预期的抑制量", "期待値に対する抑制量"], "안정 기준": ["Stable threshold", "稳定标准", "安定基準"], "빠름 기준": ["Rapid threshold", "快速标准", "急速基準"], "* 기대 속도: 치료 전 속도를 나이 1세당 15%씩 줄여 계산한 '치료하지 않았다면 예상되는 속도'입니다(Brennan 2024). 억제량 = 기대 속도 − 실제 속도.": ["* Expected rate: the pre-treatment rate reduced by 15% per year of age — the rate expected without treatment (Brennan 2024). Reduction = expected − observed.", "* 预期速度：将治疗前速度按年龄每增长1岁降低15%计算的“未治疗时的预期速度”（Brennan 2024）。抑制量 = 预期速度 − 实际速度。", "* 期待速度：治療前の速度を年齢1歳ごとに15%ずつ減らして算出した「治療しなかった場合に予想される速度」です（Brennan 2024）。抑制量 = 期待速度 − 実際の速度。"], "* 리바운드: 중단 후 속도(중단일 측정치부터 다음 치료 전까지)가 기대 속도보다 0.10mm/년 이상 빠르면 '리바운드 의심', 0.05~0.10이면 '약간 증가'로 표시합니다(Bullimore 2025).": ["* Rebound: if the post-stop rate (from the stop-date measurement until the next treatment) exceeds the expected rate by 0.10 mm/yr or more, it is marked 'Possible rebound'; 0.05–0.10 is 'Slight increase' (Bullimore 2025).", "* 反弹：停止后速度（从停止当日测量值到下一次治疗前）比预期速度快0.10mm/年以上时标记为“疑似反弹”，快0.05~0.10时标记为“略有增加”（Bullimore 2025）。", "* リバウンド：中止後の速度（中止日の測定値から次の治療前まで）が期待速度より0.10mm/年以上速い場合「リバウンドの疑い」、0.05~0.10の場合「やや増加」と表示します（Bullimore 2025）。"], "백분위 기준: 일본 아동 4–20세 곡선 (Kobayashi 2026)": ["Percentile reference: Japanese children aged 4–20 (Kobayashi 2026)", "百分位参考：日本4–20岁儿童曲线（Kobayashi 2026）", "パーセンタイル基準：日本の4–20歳の小児曲線（Kobayashi 2026）"]});  // 나이 보정 분석·일본 곡선 문구
         Object.assign(DICT, {"감량": ["Taper", "减量", "減量"], "감량 중": ["Tapering", "减量中", "減量中"], "⬇ 감량": ["⬇ Taper", "⬇ 减量", "⬇ 減量"], "감량 시작": ["Start Taper", "开始减量", "減量開始"], "감량 시작일": ["Taper Start Date", "减量开始日期", "減量開始日"], "감량 농도": ["Taper Concentration", "减量浓度", "減量濃度"], "감량 취소": ["Undo taper", "取消减量", "減量を取り消す"], "↺ 감량 취소": ["↺ Undo taper", "↺ 取消减量", "↺ 減量取消"], "⬇ 감량으로 전환": ["⬇ Switch to taper", "⬇ 改为减量", "⬇ 減量に切り替え"]});  // 감량 기능 문구
+        Object.assign(DICT, {"아트로핀 1% BID": ["Atropine 1% BID", "阿托品 1% 每日两次", "アトロピン 1% 1日2回"]});  // 고농도 아트로핀
         const LANGS = { ko: null, en: 0, zh: 1, ja: 2 };
         const LABELS = { ko: '한국어', en: 'English', zh: '中文', ja: '日本語' };
         const STORAGE_KEY = 'mt_lang';
@@ -882,7 +883,7 @@
                 <div class="card">
                     <h3 class="card-title">💊 근시 억제 치료 기록</h3>
                     <div class="treatment-form">
-                        <div class="form-group"><label>치료 종류</label><select id="treatmentType"><option value="아트로핀 0.01%">아트로핀 0.01%</option><option value="아트로핀 0.025%">아트로핀 0.025%</option><option value="아트로핀 0.05%">아트로핀 0.05%</option><option value="아트로핀 0.1%">아트로핀 0.1%</option><option value="드림렌즈">드림렌즈 (Ortho-K)</option><option value="마이사이트">마이사이트 (MiSight)</option><option value="PPSL">PPSL</option></select></div>
+                        <div class="form-group"><label>치료 종류</label><select id="treatmentType"><option value="아트로핀 0.01%">아트로핀 0.01%</option><option value="아트로핀 0.025%">아트로핀 0.025%</option><option value="아트로핀 0.05%">아트로핀 0.05%</option><option value="아트로핀 0.1%">아트로핀 0.1%</option><option value="아트로핀 1% BID">아트로핀 1% BID</option><option value="드림렌즈">드림렌즈 (Ortho-K)</option><option value="마이사이트">마이사이트 (MiSight)</option><option value="PPSL">PPSL</option></select></div>
                         <div class="form-group"><label>시작일</label><input type="date" id="treatmentDate"></div>
                         <button class="btn btn-primary btn-sm" onclick="addTreatment()">➕ 추가</button>
                     </div>
@@ -1543,7 +1544,7 @@
             });
             return out;
         })();
-        const TREATMENT_COLORS = {'아트로핀 0.01%':'#dc2626','아트로핀 0.025%':'#ea580c','아트로핀 0.05%':'#d97706','아트로핀 0.1%':'#65a30d','드림렌즈':'#059669','마이사이트':'#0891b2','PPSL':'#7c3aed'};
+        const TREATMENT_COLORS = {'아트로핀 0.01%':'#dc2626','아트로핀 0.025%':'#ea580c','아트로핀 0.05%':'#d97706','아트로핀 0.1%':'#65a30d','아트로핀 1% BID':'#be185d','드림렌즈':'#059669','마이사이트':'#0891b2','PPSL':'#7c3aed'};
         const OD_COLOR = '#0891b2', OS_COLOR = '#e11d48';
         // 측정 오차 범위. 예전에는 모든 변화량에서 이 값을 '빼서' 표시했는데,
         // 그렇게 하면 관찰기간이 짧을수록 더 많이 깎여(90일 -0.08mm/년, 2년 -0.01mm/년)
@@ -3316,7 +3317,7 @@
         // AL 0.33 vs 0.44mm), 나이가 어리고 근시가 심할수록 차이가 컸다.
         const TAPER_MONTHS = 6;              // 연구에서 쓴 감량 기간
         const TAPER_YOUNG_AGE = 12;          // 이 나이 미만이면 감량 안내를 강하게 띄운다 (연구의 '어릴수록' 결과를 반영한 참고값)
-        const ATROPINE_STEPS = ['아트로핀 0.1%', '아트로핀 0.05%', '아트로핀 0.025%', '아트로핀 0.01%'];
+        const ATROPINE_STEPS = ['아트로핀 1% BID', '아트로핀 0.1%', '아트로핀 0.05%', '아트로핀 0.025%', '아트로핀 0.01%'];
         // 감량할 수 있는 더 낮은 농도 목록 (아트로핀이 아니거나 가장 낮은 농도면 빈 목록)
         function taperOptions(type) {
             const i = ATROPINE_STEPS.indexOf(type);
